@@ -1,0 +1,6 @@
+var searchData=
+[
+  ['realizarreserva_0',['RealizarReserva',['../class_j_o_m_r___reservas___viajes___personal_1_1_gestor_reserva.html#a585a3e63794dfc324fd9e0ff63c58fef',1,'JOMR_Reservas_Viajes_Personal.GestorReserva.RealizarReserva()'],['../interface_j_o_m_r___reservas___viajes___personal_1_1_i_gestor_reserva.html#a01a8b17605554c3baa1d85da4f4a8400',1,'JOMR_Reservas_Viajes_Personal.IGestorReserva.RealizarReserva()']]],
+  ['registrarempleado_1',['RegistrarEmpleado',['../class_j_o_m_r___reservas___viajes___personal_1_1_gestor_empleado.html#a13f78ce5033e12ad2d5af071311ba212',1,'JOMR_Reservas_Viajes_Personal.GestorEmpleado.RegistrarEmpleado()'],['../interface_j_o_m_r___reservas___viajes___personal_1_1_i_gestor_empleado.html#a908cf49a81cfa27c7b2450fb32fdfda3',1,'JOMR_Reservas_Viajes_Personal.IGestorEmpleado.RegistrarEmpleado()']]],
+  ['reserva_2',['Reserva',['../class_j_o_m_r___reservas___viajes___personal_1_1_reserva.html#af920009e0fc8ceabf19b648d1f6e080d',1,'JOMR_Reservas_Viajes_Personal.Reserva.Reserva()'],['../class_j_o_m_r___reservas___viajes___personal_1_1_reserva.html#a52644fb764e29806ad8e24a244c38c9f',1,'JOMR_Reservas_Viajes_Personal.Reserva.Reserva(int id, SolicitudViaje solicitud, Destino destino)']]]
+];

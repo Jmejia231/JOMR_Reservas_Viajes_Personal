@@ -1,0 +1,26 @@
+var files_dup =
+[
+    [ "AlmacenamientoEmpleado.cs", "_almacenamiento_empleado_8cs.html", "_almacenamiento_empleado_8cs" ],
+    [ "AlmacenamientoReserva.cs", "_almacenamiento_reserva_8cs.html", "_almacenamiento_reserva_8cs" ],
+    [ "AlmacenamientoSolicitud.cs", "_almacenamiento_solicitud_8cs.html", "_almacenamiento_solicitud_8cs" ],
+    [ "Destino.cs", "_destino_8cs.html", "_destino_8cs" ],
+    [ "Empleado.cs", "_empleado_8cs.html", "_empleado_8cs" ],
+    [ "GestorEmpleado.cs", "_gestor_empleado_8cs.html", "_gestor_empleado_8cs" ],
+    [ "GestorReserva.cs", "_gestor_reserva_8cs.html", "_gestor_reserva_8cs" ],
+    [ "GestorSolicitudes.cs", "_gestor_solicitudes_8cs.html", "_gestor_solicitudes_8cs" ],
+    [ "Identificable.cs", "_identificable_8cs.html", "_identificable_8cs" ],
+    [ "IEmpleadoRepositorio.cs", "_i_empleado_repositorio_8cs.html", "_i_empleado_repositorio_8cs" ],
+    [ "IGestorEmpleado.cs", "_i_gestor_empleado_8cs.html", "_i_gestor_empleado_8cs" ],
+    [ "IGestorReserva.cs", "_i_gestor_reserva_8cs.html", "_i_gestor_reserva_8cs" ],
+    [ "IGestorSolicitudes.cs", "_i_gestor_solicitudes_8cs.html", "_i_gestor_solicitudes_8cs" ],
+    [ "IRepositorio.cs", "_i_repositorio_8cs.html", "_i_repositorio_8cs" ],
+    [ "IReservaRepositorio.cs", "_i_reserva_repositorio_8cs.html", "_i_reserva_repositorio_8cs" ],
+    [ "ISolicitudRepositorio.cs", "_i_solicitud_repositorio_8cs.html", "_i_solicitud_repositorio_8cs" ],
+    [ "MenuGestionPersonal.cs", "_menu_gestion_personal_8cs.html", "_menu_gestion_personal_8cs" ],
+    [ "MenuPeticionesViaje.cs", "_menu_peticiones_viaje_8cs.html", "_menu_peticiones_viaje_8cs" ],
+    [ "MenuReservas.cs", "_menu_reservas_8cs.html", "_menu_reservas_8cs" ],
+    [ "Persona.cs", "_persona_8cs.html", "_persona_8cs" ],
+    [ "Program.cs", "_program_8cs.html", null ],
+    [ "Reserva.cs", "_reserva_8cs.html", "_reserva_8cs" ],
+    [ "SolicitudViaje.cs", "_solicitud_viaje_8cs.html", "_solicitud_viaje_8cs" ]
+];
